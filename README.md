@@ -52,7 +52,7 @@ You are done, skip the following "Add" step.
 
 ## Add
 
-Use [mulle-sde](//github.com/mulle-sde) to add mulle-objc-debug to your project.
+Use [mulle-sde](https://mulle-sde.github.io/) to add mulle-objc-debug to your project.
 As long as your sources are using `#include "include-private.h"` and your headers use `#include "include.h"`, there will nothing more to do:
 
 ``` sh
@@ -115,14 +115,14 @@ target_link_libraries( ${PROJECT_NAME} PUBLIC mulle-objc-debug)
 
 ## Install
 
-Use [mulle-sde](//github.com/mulle-sde) to build and install mulle-objc-debug and all dependencies:
+Use [mulle-sde](https://mulle-sde.github.io/) to build and install mulle-objc-debug and all dependencies:
 
 ``` sh
 mulle-sde install --prefix /usr/local \
    https://github.com/mulle-objc/mulle-objc-debug/archive/latest.tar.gz
 ```
 
-### Legacy Installation
+### Manual Installation
 
 
 #### Requirements
