@@ -1,18 +1,11 @@
 ### 0.26.1
 
 
+* Add mulle-core and mulle-core-all-load to the CMake FetchContent example, with configurable `MULLE__CORE_TAG` and `MULLE__CORE__ALL__LOAD_TAG` cache variables
 
 
-
-
-
-
-
-
-
-* mulle-objc-debug can now be consumed as a cmake subproject, automatically inheriting include directories and dependency targets
-* dependencies are re-exported transitively, with whole-archive force-linking preserved for initialization libraries
-* add-as-subproject instructions simplified: only mulle-objc-runtime is required now
+* Point mulle-sde links to https://mulle-sde.github.io/
+* Rename the "Legacy Installation" heading to "Manual Installation"
 
 ## 0.26.0
 
